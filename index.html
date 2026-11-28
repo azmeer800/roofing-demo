@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TopRidge Roofing Co. - Roofing Contractor in Dallas, TX | Roof Replacement, Repairs, Storm Damage</title>
+<meta name="description" content="TopRidge Roofing Co., Dallas TX. Licensed roofers: full roof replacement from $8,900, repairs from $350, storm and hail damage, gutters. Free inspections, written quotes. Call (214) 555-0163.">
+<style>
+  :root{
+    --slate:#232a31; --slate2:#2f3841; --slate3:#3d4854;
+    --red:#c93a22; --red2:#e04c2e;
+    --paper:#f4f4f2; --white:#fff; --ink:#1d2329; --soft:#5d686f; --line:#dde0e2;
+    --steel:#e9ebec;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"Arial Narrow",Arial,"Helvetica Neue",Helvetica,sans-serif;
+    line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Arial Black","Arial Narrow Bold",Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.12}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding:6px 14px;border-radius:3px}
+
+  .emergency{background:var(--red);color:#fff;text-align:center;padding:11px 16px;font-weight:700;font-size:17px;letter-spacing:.03em}
+  .emergency a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-size:19px;white-space:nowrap}
+  .emergency .pulse{display:inline-block;width:9px;height:9px;border-radius:50%;background:#fff;margin-right:9px;animation:pl 1.2s infinite}
+  @keyframes pl{0%,100%{opacity:1}50%{opacity:.25}}
+
+  header{position:sticky;top:0;z-index:60;background:var(--slate);border-bottom:4px solid var(--red)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .brand{color:#fff;text-decoration:none;font-family:"Arial Black",Arial,sans-serif;font-size:22px;text-transform:uppercase;line-height:1.05}
+  .brand span{color:var(--red2)}
+  .brand small{display:block;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.3em;color:#a7b2ba;font-weight:700}
+  .links{display:flex;gap:26px;align-items:center}
+  .links a{color:#d3dbe0;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  .links a:hover{color:#fff}
+  .callbtn{background:var(--red);color:#fff!important;padding:11px 18px;border-radius:4px}
+  .callbtn:hover{background:var(--red2)}
+  @media(max-width:820px){.links a:not(.callbtn){display:none}}
+
+  .hero{background:linear-gradient(135deg,var(--slate) 55%,var(--slate3));color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-70px;top:-70px;width:340px;height:340px;border:44px solid rgba(201,58,34,.18);border-radius:50%}
+  .hero h1{font-size:clamp(34px,5.4vw,58px);max-width:760px}
+  .hero h1 span{color:var(--red2)}
+  .hero p{max-width:620px;color:#ccd4da;font-size:18px;margin:18px 0 26px;font-family:Arial,sans-serif}
+  .trustrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+  .trust{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-left:5px solid var(--red);padding:10px 16px;font-weight:700;font-size:14px;letter-spacing:.04em}
+  .trust b{color:var(--red2)}
+  .herobtns{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:2}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:15px 28px;border-radius:4px;font-size:15px}
+  .btn-o{background:var(--red);color:#fff}.btn-o:hover{background:var(--red2)}
+  .btn-g{border:2px solid #fff;color:#fff}.btn-g:hover{background:rgba(255,255,255,.12)}
+
+  section{padding:62px 0}
+  .sec-head{margin-bottom:30px}
+  .sec-head h2{font-size:clamp(26px,3.6vw,38px);color:var(--slate)}
+  .sec-head p{color:var(--soft);max-width:640px;margin-top:8px;font-family:Arial,sans-serif}
+  .sec-head .tag{margin-bottom:12px}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .svc{background:var(--white);border:1px solid var(--line);border-top:6px solid var(--slate);padding:24px;border-radius:4px}
+  .svc.hot{border-top-color:var(--red)}
+  .svc h3{font-size:18px;color:var(--slate);margin-bottom:6px}
+  .svc p{color:var(--soft);font-size:15px;font-family:Arial,sans-serif}
+  .price{margin-top:14px;font-family:"Arial Black",Arial,sans-serif;color:var(--red);font-size:20px}
+  .price small{font-family:Arial,sans-serif;color:var(--soft);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+  .note{margin-top:18px;background:var(--steel);border-left:6px solid var(--red);padding:16px 20px;font-family:Arial,sans-serif;font-size:15px}
+
+  .reviews{background:var(--slate);color:#fff}
+  .reviews .sec-head h2{color:#fff}
+  .ratingline{font-size:19px;font-weight:700;margin-bottom:26px}
+  .ratingline .stars{color:#ffb02e;letter-spacing:3px;font-size:22px}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+  .rev{background:var(--slate2);border:1px solid rgba(255,255,255,.14);padding:24px;border-radius:4px}
+  .rev .stars{color:#ffb02e;letter-spacing:2px}
+  .rev p{font-family:Arial,sans-serif;color:#d9e0e6;margin:10px 0 14px;font-size:15px}
+  .rev b{color:var(--red2);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+
+  .two{display:grid;grid-template-columns:1.2fr .8fr;gap:26px}
+  @media(max-width:820px){.two{grid-template-columns:1fr}}
+  .panel{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:28px}
+  .panel h3{color:var(--slate);font-size:20px;margin-bottom:16px}
+  .areas{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-family:Arial,sans-serif;font-size:15px}
+  .areas li:before{content:"▸ ";color:var(--red);font-weight:900}
+  .info-line{font-family:Arial,sans-serif;font-size:15px;margin-bottom:14px}
+  .info-line b{display:block;color:var(--slate);text-transform:uppercase;font-size:12px;letter-spacing:.16em;margin-bottom:2px}
+  .info-line a{color:var(--red);font-weight:700;text-decoration:none;font-size:19px}
+
+  .formsec{background:var(--steel)}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){form{grid-template-columns:1fr}}
+  label{font-family:Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);display:block;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:13px;border:1px solid #bcc3c8;border-radius:4px;font-family:Arial,sans-serif;font-size:15px;background:#fff}
+  textarea{grid-column:1/-1;min-height:96px}
+  button.submit{background:var(--red);color:#fff;border:none;padding:16px;font-family:"Arial Black",Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:16px;border-radius:4px;cursor:pointer;grid-column:1/-1}
+  button.submit:hover{background:var(--red2)}
+  .formnote{grid-column:1/-1;font-family:Arial,sans-serif;font-size:13px;color:var(--soft);text-align:center}
+
+  footer{background:var(--slate);color:#a7b2ba;padding:44px 0 90px;font-family:Arial,sans-serif;font-size:14px}
+  footer .fbrand{color:#fff;font-family:"Arial Black",Arial,sans-serif;text-transform:uppercase;font-size:19px;margin-bottom:10px}
+  footer .fbrand span{color:var(--red2)}
+  footer a{color:var(--red2);font-weight:700;text-decoration:none}
+  .demoflag{margin-top:22px;border-top:1px solid rgba(255,255,255,.16);padding-top:18px;font-size:13px;color:#84919b}
+
+  .sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--red);color:#fff;text-align:center;padding:14px;font-family:"Arial Black",Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:16px;text-decoration:none;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+
+<div class="emergency"><span class="pulse"></span>STORM DAMAGE? - leaking roof or missing shingles? <a href="tel:+12145550163">Call (214) 555-0163 now</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">Top<span>Ridge</span> Roofing Co.<small>Licensed · Insured · Dallas TX</small></a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Service Area</a>
+      <a href="#quote" class="callbtn">Free Inspection</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">Dallas-Fort Worth Roofers</span>
+    <h1>A roof over your head you <span>never have to think about</span></h1>
+    <p>TopRidge replaces and repairs roofs across Dallas-Fort Worth with written, fixed quotes, photo reports at every stage, and a 10-year workmanship warranty. Free inspections, no pressure, no obligation.</p>
+    <div class="trustrow">
+      <div class="trust">Licensed &amp; <b>fully insured</b></div>
+      <div class="trust"><b>10-year</b> workmanship warranty</div>
+      <div class="trust"><b>4.8★</b> from 640+ Google reviews</div>
+      <div class="trust">Free <b>drone inspection</b></div>
+    </div>
+    <div class="herobtns">
+      <a class="btn btn-o" href="tel:+12145550163">Call (214) 555-0163</a>
+      <a class="btn btn-g" href="#quote">Get a Free Inspection</a>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Services &amp; Prices</span>
+      <h2>What we do, and what it starts at</h2>
+      <p>Straight starting prices for the Dallas area. Every job starts with a free inspection and a written fixed quote - the price we sign is the price you pay.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc hot"><h3>Full Roof Replacement</h3><p>Complete tear-off and replacement with architectural shingles, new underlayment and ventilation, most homes done in 1-2 days.</p><div class="price"><small>From</small> $8,900</div></div>
+      <div class="svc"><h3>Roof Repairs</h3><p>Leaks, missing shingles, damaged flashing and vent boots. Most repairs finished in a single visit.</p><div class="price"><small>From</small> $350</div></div>
+      <div class="svc"><h3>Storm &amp; Hail Damage</h3><p>Full damage report with photos for your insurer, emergency tarping, and repairs handled start to finish.</p><div class="price"><small>Inspection</small> Free</div></div>
+      <div class="svc"><h3>Metal Roofing</h3><p>Standing-seam metal roofs built for Texas heat and hail, with a 40+ year material life.</p><div class="price"><small>From</small> $14,500</div></div>
+      <div class="svc"><h3>Tile &amp; Slate Roofs</h3><p>Specialist installation and repair of tile and slate, including underlayment renewal on older roofs.</p><div class="price"><small>From</small> $16,000</div></div>
+      <div class="svc"><h3>Gutters &amp; Drainage</h3><p>Seamless gutter installation, gutter guards and downspout work to keep water away from your foundation.</p><div class="price"><small>From</small> $850</div></div>
+      <div class="svc"><h3>Roof Inspections</h3><p>Drone and on-roof inspection with a written condition report and photos, for buyers, sellers and annual checks.</p><div class="price"><small>Homeowners</small> Free</div></div>
+      <div class="svc"><h3>Skylights &amp; Ventilation</h3><p>Leak-free skylight fitting and attic ventilation that cuts cooling bills and extends roof life.</p><div class="price"><small>From</small> $620</div></div>
+      <div class="svc"><h3>Commercial Roofing</h3><p>Flat and low-slope systems for shops, offices and warehouses, with maintenance plans available.</p><div class="price"><small>Quotes</small> Free</div></div>
+    </div>
+    <div class="note"><b>Our promise:</b> photo updates at every stage, a magnet sweep for nails before we leave, and a 10-year workmanship warranty in writing on every replacement.</div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Customer Reviews</span><h2>DFW homeowners trust the Ridge</h2></div>
+    <div class="ratingline"><span class="stars">★★★★★</span> 4.8 rating · 640+ verified Google reviews</div>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>"Hail took out half our street. TopRidge documented everything for the insurer, replaced the roof in a day and a half, and the yard was spotless after."</p><b>Greg M. - Plano</b></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"Three quotes, theirs was the middle one but the only written fixed price. No surprises, photos at every stage, and the crew chief walked the roof with me at the end."</p><b>Angela S. - Irving</b></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"A leak two other companies could not find, sorted in one visit for the quoted price. That was two rainy seasons ago and it is still dry."</p><b>Robert T. - Garland</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Where We Work</span><h2>Serving Dallas-Fort Worth</h2></div>
+    <div class="two">
+      <div class="panel">
+        <h3>Service Area</h3>
+        <ul class="areas">
+          <li>Dallas (all areas)</li><li>Fort Worth</li><li>Plano</li><li>Irving</li>
+          <li>Garland</li><li>Arlington</li><li>Frisco</li><li>McKinney</li>
+          <li>Richardson</li><li>Carrollton</li><li>Mesquite</li><li>Grand Prairie</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Visit or Call</h3>
+        <div class="info-line"><b>Phone</b><a href="tel:+12145550163">(214) 555-0163</a></div>
+        <div class="info-line"><b>Office</b>7310 W Northwest Hwy, Dallas, TX 75225</div>
+        <div class="info-line"><b>Hours</b>Mon-Sat, 7:00am - 7:00pm<br>Storm line answered 24/7</div>
+        <div class="info-line"><b>Licence</b>TX roofing contractor · Fully insured · BBB A+ rated</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="formsec" id="quote">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Free Inspection</span>
+      <h2>Tell us what your roof is doing</h2>
+      <p>Send a few details and we will call back to arrange a free inspection with a written report. Actively leaking? Call instead, the storm line is answered around the clock.</p>
+    </div>
+    <form onsubmit="event.preventDefault();alert('Thanks! TopRidge will call you back shortly.');">
+      <div><label for="r-name">Your name</label><input id="r-name" type="text" placeholder="Full name" required></div>
+      <div><label for="r-phone">Phone</label><input id="r-phone" type="tel" placeholder="(214) 555-0000" required></div>
+      <div><label for="r-svc">What do you need?</label>
+        <select id="r-svc"><option>Free inspection</option><option>Roof replacement</option><option>Roof repair / leak</option><option>Storm or hail damage</option><option>Gutters</option><option>Something else</option></select></div>
+      <div><label for="r-area">Your area</label><input id="r-area" type="text" placeholder="e.g. Plano"></div>
+      <textarea placeholder="Tell us about the roof - age if you know it, where the leak shows, any storm damage."></textarea>
+      <button class="submit" type="submit">Request My Free Inspection</button>
+      <div class="formnote">No spam, no obligation, no doorstep pressure. Written quote only.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand">Top<span>Ridge</span> Roofing Co.</div>
+    <p>7310 W Northwest Hwy, Dallas, TX 75225 · <a href="tel:+12145550163">(214) 555-0163</a> · Licensed &amp; insured</p>
+    <p style="margin-top:6px">Roof replacement, repairs, storm damage and gutters across Dallas-Fort Worth.</p>
+    <div class="demoflag">
+      <p>Concept demo website designed by Azher for roofing businesses. Not a real business.</p>
+      <p style="margin-top:4px">Designed by Azher · Malegaon, Maharashtra 423203, India</p>
+    </div>
+  </div>
+</footer>
+
+<a class="sticky-call" href="tel:+12145550163">☎ Tap to Call - (214) 555-0163</a>
+
+</body>
+</html>
